@@ -1,0 +1,31 @@
+{
+  "name": "openclaw-cloudflare-template",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "OpenClaw deployment on Cloudflare Workers + Containers",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "start": "wrangler dev",
+    "types": "wrangler types",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@cloudflare/puppeteer": "^1.0.5",
+    "@cloudflare/sandbox": "*",
+    "hono": "^4.11.6",
+    "jose": "^6.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250109.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.50.0"
+  },
+  "author": "",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chronicinternet-1/openclaw-cloudflare-template.git"
+  }
+}
